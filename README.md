@@ -29,14 +29,14 @@ instead` - so the file is currently inert.
 
 ```sh
 git clone https://github.com/MEIZU-22-SM8735-Development/firmware
-python3 tools/meizu22/prepare_artifacts.py --from-repo ../firmware
+python3 tools/meizu22/fetch-firmware.py --from-repo ../firmware
 ```
 
 The tool verifies every file against `manifest.json` and copies it into
 `artifacts/meizu22/`, from where the build embeds what early boot needs
 (GPU, video, WiFi, Bluetooth, touch) and leaves the rest for the root
 filesystem. Extracting from your own factory images is still supported
-(`prepare_artifacts.py --images <factory-image-dir>`).
+(`fetch-firmware.py --images <factory-image-dir>`).
 
 ## Why firmware is not in the kernel tree
 
